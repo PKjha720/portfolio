@@ -391,7 +391,7 @@ footer {
 
       <article class="feature">
         <div class="feature-head">
-          <h3>AeroRAG — hybrid retrieval over civil aviation regulation</h3>
+          <h3>AeroRAG: hybrid retrieval over civil aviation regulation (independent research, sole author)</h3>
           <div class="feature-links">
             <a href="https://github.com/PKjha720/aviation-rag" target="_blank" rel="noopener">Code</a>
             <a href="https://aviation-rag-by-prabhat.streamlit.app" target="_blank" rel="noopener">Live demo</a>
@@ -400,7 +400,7 @@ footer {
         </div>
 
         <p>
-          Retrieval and question answering over 43 DGCA and ICAO regulatory documents: 10,572 chunks, 368 of
+          Retrieval and question answering over 43 Indian civil aviation regulatory documents (DGCA, AAI and ICAO; 1,969 pages): 10,572 chunks, 368 of
           them derived from tables. Sparse and dense retrieval run in parallel, are merged by Reciprocal Rank
           Fusion, rescored by a cross-encoder, and answered with citation-enforced prompting. There is no
           retrieval framework underneath it, which is what makes each stage independently ablatable.
@@ -418,7 +418,7 @@ footer {
               <tr><th scope="col">Configuration</th><th scope="col" class="num">Recall@5</th><th scope="col" class="num">MRR@10</th></tr>
             </thead>
             <tbody>
-              <tr><td>Dense only</td><td class="num">0.69</td><td class="num">0.660</td></tr>
+              <tr><td>Dense + reranking</td><td class="num">0.69</td><td class="num">0.660</td></tr>
               <tr><td>RRF fused, no reranking</td><td class="num">0.76</td><td class="num">0.655</td></tr>
               <tr class="highlight"><td>Full pipeline</td><td class="num">0.80</td><td class="num">0.725</td></tr>
               <tr><td>BM25 + reranking</td><td class="num">0.80</td><td class="num">0.730</td></tr>
@@ -447,7 +447,7 @@ footer {
         </p>
         <p>
           Deployed at roughly 2.3 s median end-to-end latency: 120 ms retrieval, 400 ms fusion and reranking,
-          1.8 s generation. Code and the evaluation set are released under MIT; indices rebuild with ingest.py.
+          1.8 s generation (measured with an earlier 70B generation model). Code and the evaluation set are released under MIT; indices rebuild with ingest.py.
         </p>
 
         <div class="tags">
