@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prabhat Kumar Jha — Retrieval &amp; ML Systems Engineer</title>
-<meta name="description" content="Prabhat Kumar Jha builds and operates production retrieval pipelines for regulated domains — aviation safety, compliance and financial services. Currently AI Operations at Bread Financial.">
+<title>Prabhat Kumar Jha: Retrieval &amp; ML Systems Engineer</title>
+<meta name="description" content="Prabhat Kumar Jha builds and operates production retrieval pipelines for regulated domains: aviation safety, compliance and financial services. Previously AI Operations at Bread Financial and Airports Authority of India.">
 <meta name="author" content="Prabhat Kumar Jha">
 <meta name="theme-color" content="#1A4FA0">
-<meta property="og:title" content="Prabhat Kumar Jha — Retrieval &amp; ML Systems Engineer">
-<meta property="og:description" content="Production retrieval pipelines for regulated domains. AI Operations at Bread Financial; previously Airports Authority of India.">
+<meta property="og:title" content="Prabhat Kumar Jha: Retrieval &amp; ML Systems Engineer">
+<meta property="og:description" content="Production retrieval pipelines for regulated domains. Previously AI Operations at Bread Financial and Airports Authority of India.">
 <meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -328,10 +328,10 @@ footer {
 
   <div class="wrap">
     <section class="hero">
-      <div class="eyebrow">Bengaluru, India <span class="pill">Bread Financial</span></div>
+      <div class="eyebrow">Bengaluru, India <span class="pill">ISEC 2027 paper accepted</span></div>
       <h1>Retrieval systems for domains where a missed document has a cost.</h1>
       <p class="lede">
-        I build and operate production retrieval pipelines. Currently <strong>Senior Associate, AI Operations
+        I build and operate production retrieval pipelines. Until December 2026 I was <strong>Senior Associate, AI Operations
         at Bread Financial</strong>, working on the enterprise knowledge platform that serves the business.
         Before that, four years at <strong>Airports Authority of India</strong> running the data and ML
         infrastructure behind deployed forecasting models.
@@ -356,19 +356,19 @@ footer {
       <h2>Where the work has been.</h2>
 
       <div class="role">
-        <div class="role-meta"><b>Jul 2026 — Present</b>Bengaluru</div>
+        <div class="role-meta"><b>Jul 2026 - Dec 2026</b>Bengaluru</div>
         <div>
           <h3>Senior Associate, Artificial Intelligence Operations</h3>
           <div class="org">Bread Financial · Content &amp; Knowledge Management</div>
           <ul>
-            <li>Work on an enterprise retrieval-augmented knowledge platform built on <strong>Haystack, Redis and LiteLLM</strong>, deployed on AWS EKS.</li>
+            <li>Worked on an enterprise retrieval-augmented knowledge platform built on <strong>Haystack, Redis and LiteLLM</strong>, deployed on AWS EKS.</li>
             <li>Responsible for pipeline reliability, security patching and architectural changes to the retrieval stack.</li>
           </ul>
         </div>
       </div>
 
       <div class="role">
-        <div class="role-meta"><b>Jun 2022 — Jul 2026</b>Kolkata · Chhatrapati Sambhajinagar</div>
+        <div class="role-meta"><b>Jun 2022 - Jul 2026</b>Kolkata · Chhatrapati Sambhajinagar</div>
         <div>
           <h3>Junior Executive (Technical)</h3>
           <div class="org">Airports Authority of India</div>
@@ -438,13 +438,19 @@ footer {
           flattens tables into prose, so no table reached the index as a table. After rebuilding ingestion to
           preserve them, table-evidence queries still retrieve at 0.675 Recall@5 against 0.925 for prose
           (p = 0.010), and 0.500 against 0.875 under dense retrieval alone (p = 0.0006). That gap is confounded
-          with chunk length &mdash; table chunks are longer by construction, and table chunks under the
+          with chunk length: table chunks are longer by construction, and table chunks under the
           embedder&rsquo;s 256-token limit retrieve at 1.000 (full pipeline), indistinguishable from prose; see the
           <a href="https://github.com/PKjha720/aviation-rag#readme">repository README</a>. Neither fusion nor
           reranking closes that gap. Since 21% of the corpus pages carry no text layer at all, a benchmark built
           from the index cannot see what ingestion discarded, which is the argument for reporting a coverage
           audit alongside recall. A follow-up OCR experiment indexed 403 of the 419 untexted pages, raising page
           coverage from 78.7% to 99.2%, but no scanned table entered the index as a table.
+        </p>
+        <p>
+          The coverage, chunk-length and benchmark-bias findings are written up in &ldquo;What Our Benchmark
+          Could Not See: Testing a RAG System over Indian Aviation Regulations&rdquo; (sole author), accepted, to
+          appear in the Workshop on Generative AI and Software Engineering (GenAI&amp;SE 2027) at ISEC 2027,
+          Mumbai, February 2027 (ACM).
         </p>
         <p>
           Deployed at roughly 2.3 s median end-to-end latency: 120 ms retrieval, 400 ms fusion and reranking,
@@ -581,7 +587,7 @@ footer {
         <div class="rec-group">
           <h3>Academic</h3>
           <dl>
-            <div class="rec-row"><dt>B.E. Mechanical Engineering<small>Birla Institute of Technology, Mesra · 2014–18</small></dt><dd>8.32/10</dd></div>
+            <div class="rec-row"><dt>B.E. Mechanical Engineering<small>Birla Institute of Technology, Mesra · 2014 to 2018</small></dt><dd>8.32/10</dd></div>
             <div class="rec-row"><dt>University batch topper<small>Highest academic standing in the batch</small></dt><dd>Rank 1</dd></div>
             <div class="rec-row"><dt>IIT Delhi M.Tech, AI &amp; Data Science<small>Admitted 2022, declined</small></dt><dd>Admit</dd></div>
             <div class="rec-row"><dt>Tata Millennial Scholarship</dt><dd>4 years</dd></div>
